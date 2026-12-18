@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# task data (large / regenerated)
+task2/train_data.npz
+task4/*.npy
+task4/*.h5
+task6/*.csv
+task6/*.h5
